@@ -18,5 +18,5 @@ The Jupyter Notebook contains the data cleaning, processing, exploratory analysi
 - Plotly
 
 ## Data Sources
-- [Federal Election Commission]([url](https://www.fec.gov/data/receipts/?data_type=processed&two_year_transaction_period=2026&min_date=01%2F01%2F2025&max_date=12%2F31%2F2026))
-- [APNews]([url](https://apnews.com/projects/elections-2026/))
+- [Federal Election Commission]([(https://www.fec.gov/data/receipts/?data_type=processed&two_year_transaction_period=2026&min_date=01%2F01%2F2025&max_date=12%2F31%2F2026)])
+- [APNews]([(https://apnews.com/projects/elections-2026/)])
