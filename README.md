@@ -10,7 +10,7 @@ This project explores the relationship between campaign fundraising, spending, a
 Through data analysis and visualization, this project seeks to better understand the role of money in American elections and its implications for the accessibility of political office.
 
 ## Project Contents
--Data: Original campaign finance and election results datasets, alongside cleaned and processed datasets used throughout the analysis.
+- Data: Original campaign finance and election results datasets, alongside cleaned and processed datasets used throughout the analysis.
 - Data Analysis: A Jupyter Notebook documenting the data cleaning, processing, statistical calculations, and visualization methods used in this project.
 
 - Data Story: A visual narrative presenting the project's key findings and exploring the broader relationship between money, electoral success, and political power.
